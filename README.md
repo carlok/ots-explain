@@ -4,6 +4,8 @@
 
 *A real stamp from 2026-11-08, checked in the page against two public explorers (`./podman.sh hero` retakes this picture).*
 
+**Try it: https://carlok.github.io/ots-explain/** (the same single file as `dist/index.html`; GitHub Pages serves only that file, no server and no Python).
+
 Check, understand and create [OpenTimestamps](https://opentimestamps.org/) proofs in one place: open a `.ots` proof and
 see **every hop** from your file to a Bitcoin block, or stamp a file and upgrade it later, with the file never leaving
 your machine. Two **independent implementations of one written spec** must print byte-identical reports:

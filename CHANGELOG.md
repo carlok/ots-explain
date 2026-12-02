@@ -5,6 +5,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
 ## [Unreleased]
 
 ### Added
+- The page is live on GitHub Pages (https://carlok.github.io/ots-explain/), deployed by `pages.yml` from `dist/index.html` alone. Checked there on 2026-12-02: the CSP holds and the real proof in `vectors/real/` proves against both explorers.
 - `AGENT.md`: setup, test and coverage commands, layout and agent conventions (coverage before commit, no secrets in repo, general public docs).
 
 ### Changed
