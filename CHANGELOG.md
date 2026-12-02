@@ -8,6 +8,7 @@ Format: [Keep a Changelog](https://keepachangelog.com/en/1.1.0/). Versions: [Sem
 - `AGENT.md`: setup, test and coverage commands, layout and agent conventions (coverage before commit, no secrets in repo, general public docs).
 
 ### Changed
+- Dependencies, 2026-12-02: esbuild 0.28.2 (`dist/` rebuilt; the Dependabot PR alone left `dist/` stale and failed the freshness check), `codeql-action` 4.39.5 for init and analyze together, Playwright 1.65.1, `@types/node` 26.6.11, and four workflow actions (`attest-build-provenance` 4.2.2, `action-gh-release` 3.0.4, `deploy-pages` 5.0.1, `configure-pages` 6.0.0; the release job only runs on a tag, so those two are untested until the next one). Merging the Playwright PR alone had left the `ci` image tag one version behind, so `./podman.sh test` could not find Chromium; the tag moved, and `test/test_pins.py` now fails a bump that changes one without the other.
 - `SECURITY.md`, `CODE_OF_CONDUCT.md` (Contributor Covenant 2.1), `CONTRIBUTING.md`, and `README.md`: private security reporting via GitHub advisories; conduct enforcement contact in `CODE_OF_CONDUCT.md`.
 
 ### Fixed

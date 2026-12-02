@@ -912,6 +912,7 @@ var ParseError = class extends Error {
     this.code = code;
     this.name = "ParseError";
   }
+  code;
 };
 var MAGIC = new Uint8Array([
   0,
@@ -981,6 +982,9 @@ var Reader = class {
     this.onShort = onShort;
     this.onLong = onLong;
   }
+  b;
+  onShort;
+  onLong;
   pos = 0;
   get left() {
     return this.b.length - this.pos;
